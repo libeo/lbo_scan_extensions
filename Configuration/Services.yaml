@@ -1,0 +1,13 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Libeo\LboScanExtensions\:
+    resource: '../Classes/*'
+
+  Libeo\LboScanExtensions\Command\ScanExtensionsCommand:
+    tags:
+      - name: console.command
+        command: 'lbo_scan_extensions:scan-extensions'

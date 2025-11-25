@@ -1,0 +1,25 @@
+{
+    "name": "libeo/lbo_scan_extensions",
+    "type": "typo3-cms-extension",
+    "description": "Scan Extensions for deprecated code",
+    "license": "AGPL-3.0",
+    "authors": [
+        {
+            "name": "Pierre Boivin",
+            "email": "pierre.boivin@libeo.com"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^13.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Libeo\\LboScanExtensions\\": "Classes"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "lbo_scan_extensions"
+        }
+    }
+}
